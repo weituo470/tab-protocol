@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt the TAB Protocol, please cite it as below."
+title: "TAB Protocol: press TAB to continue any AI agent"
+abstract: >-
+  A cross-agent interaction protocol: every agent reply ends with exactly one
+  concrete next-step instruction written in the user's voice; replying "TAB"
+  executes it, "TAB + adjustments" executes it with overrides, and a safety
+  redline keeps irreversible actions at pre-check. Includes a human-AI sync
+  metric (pure-TAB acceptance rate) and a draft v2 "cognitive return" edition.
+authors:
+  - alias: "weituo470"
+type: software
+version: "1.0.0"
+date-released: "2026-12-12"
+license: CC-BY-4.0
+repository-code: "https://github.com/weituo470/tab-protocol"
+keywords:
+  - ai-agents
+  - prompt-protocol
+  - human-ai-interaction
+  - codex
+  - claude-code
+  - gemini-cli
+  - antigravity

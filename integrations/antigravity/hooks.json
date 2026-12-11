@@ -1,0 +1,11 @@
+{
+  "tab-next-step-resolver": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/resolve-tab-hook.mjs",
+        "timeout": 8
+      }
+    ]
+  }
+}

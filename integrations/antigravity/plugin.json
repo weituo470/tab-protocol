@@ -1,0 +1,12 @@
+{
+  "name": "tab-next-step",
+  "displayName": "TAB Next Step",
+  "version": "1.1.0",
+  "description": "Appends one concrete, high-leverage next-step TAB prediction to every substantive reply and deterministically resolves TAB / TAB + adjustments from the conversation transcript via a PreInvocation hook.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "TAB",
+    "TAB，先出方案不改代码",
+    "为当前任务给出最高杠杆的下一步 TAB 预测"
+  ]
+}
